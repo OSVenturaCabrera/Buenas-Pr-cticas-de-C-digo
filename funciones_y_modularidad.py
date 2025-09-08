@@ -1,6 +1,6 @@
 #La idea es que tú escribas el código, y solo incluyas 
 # comentarios claros y sencillos explicando qué hace cada parte.
-#=========================================================================================== Starlyn
+#=========================================================================================== Israel
 #============================================================== 
 # EJERCICIOS DE FUNCIONES Y MODULARIDAD
 
