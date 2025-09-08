@@ -1,3 +1,5 @@
+#=========================================================================================== Starlyn
+
 #Cada ejercicio contiene código antiguo o “feo”, 
 # y tu tarea será mejorarlo aplicando nombres claros, 
 # modularidad, indentación correcta y comentarios simples.

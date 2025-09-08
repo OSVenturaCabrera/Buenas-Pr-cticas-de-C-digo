@@ -1,5 +1,6 @@
 #Solo tienen comentarios explicativos, y tú aplicas nombres claros e indentación:
-#================================================================================== tarea
+#=========================================================================================== Starlyn
+#================================================================================== 
 # EJERCICIOS DE NOMBRES CLAROS Y INDENTACIÓN
 
 # Ejercicio 1: Información de un estudiante

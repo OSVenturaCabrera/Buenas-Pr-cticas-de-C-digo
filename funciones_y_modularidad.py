@@ -1,6 +1,7 @@
 #La idea es que tú escribas el código, y solo incluyas 
 # comentarios claros y sencillos explicando qué hace cada parte.
-#============================================================== tarea
+#=========================================================================================== Starlyn
+#============================================================== 
 # EJERCICIOS DE FUNCIONES Y MODULARIDAD
 
 # Ejercicio 1: Función que saluda
