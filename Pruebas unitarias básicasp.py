@@ -2,7 +2,7 @@
 # La idea es que escribas pruebas unitarias para distintos casos 
 # y verifiques que tu código funciona correctamente.
 #===================================================================================================== 
-#=========================================================================================== Orlin 
+#=========================================================================================== Emil
 
 #Qué debes hacer:
 #Crear un archivo separado test_funciones.py. ya esta creado solo tienes que ir hacer las pruebas ahi
