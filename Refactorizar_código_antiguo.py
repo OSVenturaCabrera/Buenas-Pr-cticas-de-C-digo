@@ -12,8 +12,8 @@
 l = [1,2,3,4,5,6]
 s = 0
 for i in l:
- if i%2==0:
-  s=s+i
+  if i%2==0:
+    s=s+i
 print(s)
 
 # Ejercicio 2
